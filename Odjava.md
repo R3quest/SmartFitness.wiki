@@ -1,0 +1,1 @@
+Pritiskom na gumb “Odjava” ili klikom na “x” u gornjem desnom kutu prozora odjavljujete se i uspješno ste se odjavili i dolazite na prozor za prijavu.
