@@ -1,0 +1,3 @@
+![](https://github.com/R3quest/SmartFitness/blob/master/Slike/Statistika.jpg)
+
+Odabirom učenika (broj 1.) dobivamo listu vježbi na kojima učenik sudjeluje. Selekcijom drugog učenika ili vježbe dobivamo druge rezultate. Možemo vidjeti kako je učenik napredovao u pojedinoj vježbi kroz vrijeme i da li je došlo do napretka. Iz priloženog vidimo učenikov prosječni rezultat na pojedinoj vježbi kao i standardnu devijaciju, i njegov ukupni napredak odnosno razliku najboljeg rezultata i početnog rezultata. Po tome također učeniku možemo predložit sport koji je idealan za njega.
