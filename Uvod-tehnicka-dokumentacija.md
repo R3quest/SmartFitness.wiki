@@ -1,0 +1,1 @@
+Pomoću dokumenta koji smo dobili na kolegiju Programsko inženjerstvo (IEEE Std 830-1998) u sljedećih nekoliko stranica ćemo objasniti i prikazati aplikaciju koju smo izradili.
