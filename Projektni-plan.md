@@ -1,0 +1,2 @@
+Kako bi uspješno izvršili dogovoreni projekt nakon provedene analize te u suradnji sa određenim studentima kineziološkog fakulteta razradili smo određene funkcionalnosti koje su bile ključne za kompletnost cijele aplikacije. Kada smo uvidjeli od kojih ključnih funkcionalnosti se sastoji naša aplikacija dogovorili smo se oko podjele zadataka te smo nakon toga krenuli u realizaciju postavljenog cilja. Stoga ključna stvar za realizaciju našeg projekta jest podjela zadataka te određivanje funkcionalnosti koje ćemo predstaviti u sljedećem dijelu.
+
