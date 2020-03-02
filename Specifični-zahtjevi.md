@@ -1,0 +1,1 @@
+U ovom poglavlju detaljno će se pojasniti era model, opisati slučajevi korištenja te dijagram klasa.
