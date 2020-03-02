@@ -1,0 +1,1 @@
+Dokument sadrži sva važna uputstva namjenjene korisnicima aplikacije SmartFitness. U uvodnom dijelu prikazana je prijava i na navigacijski izbornik te općenito kretanje kroz aplikaciju. Prikazat ćemo kretanje kroz navigacijski izbornik i svaku njegovu funkciju.
