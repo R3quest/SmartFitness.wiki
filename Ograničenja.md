@@ -1,0 +1,1 @@
+Budući da je aplikacija napravljena u C# programskom jeziku u Visual Studiu 2017 za korištenje aplikacije potrebno je imati operacijski sustav Windows. To je ujedno i jedino ograničenje koju aplikacija posjeduje.
