@@ -1,0 +1,1 @@
+Aplikacija "SmartFitness" namijenjena je profesorima tjelesnog odgoja. Kroz aplikaciju je omogućeno praćenje napretka i razvoja učenika i njihovih motoričkih vještina te omogućiti kreiranje, dodavanje, brisanje i ažuriranje učenika i stavki praćenja kroz godine osnovnoškolskog ili srednjoškolskog obrazovanja.
