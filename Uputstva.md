@@ -1,0 +1,1 @@
+Aplikacija je jednostavna za uporabu i u slučaju bilo kakve pogreške dobit ćete povratnu informaciju, ako pogreška nije definirana ili aplikacija ne radi kako treba kontaktirajte nas.
