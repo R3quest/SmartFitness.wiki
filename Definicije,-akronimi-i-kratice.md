@@ -1,0 +1,1 @@
+ERA model - ERA je skraćenica od eng. Entity Relationship Attribute, što u prijevodu znači entiteti, veze i atributi te su to osnovne komponente koje sačinjavaju svaki ERA model.
