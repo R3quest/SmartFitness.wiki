@@ -1,0 +1,1 @@
+Kako bi mogli koristiti aplikaciju potrebno je imati računalo(laptop ili stolno računalo uz ekran, tipkovnicu,miš).
