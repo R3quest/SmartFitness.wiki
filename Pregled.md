@@ -1,0 +1,1 @@
+Na sljedećim stranicama slijedi opis aplikacije.
