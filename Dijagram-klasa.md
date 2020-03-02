@@ -1,0 +1,3 @@
+![](https://github.com/R3quest/SmartFitness/blob/master/Slike/DK%20-%20klase.PNG)
+
+Na slici je prikazan dijagram klasa, atributi korišteni u klasama, metode i (eng. properties). Prikazan je kratki pregled klasa aplikacije te veze između njih. Dijagram klasa rađen je prema ERA modelu. U pojedinim klasama imamo liste drugih klasa s obzirom na to da je veza “više”. Za implementaciju svega koristit ćemo entity framework kako bi aplikacija i baza mogle “komunicirati”.
