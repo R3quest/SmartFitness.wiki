@@ -1,0 +1,1 @@
+Svrha ovog dokumenta je detaljni opis rada aplikacije i korisnika te aplikacije. Tehnička dokumentacija je napisana za sve korisnike aplikacije SmartFitness
